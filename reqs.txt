@@ -1,2 +1,7 @@
 pandas
 ipykernel
+numpy
+scikit-learn
+tensorflow>=2.10
+matplotlib
+tensorflow[and-cuda]
